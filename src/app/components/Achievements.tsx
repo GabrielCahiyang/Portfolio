@@ -32,6 +32,15 @@ export function Achievements() {
 
   const achievements: Achievement[] = [
     {
+      title: "Tatak Ormoc Business Awards",
+      description: "Certificate of Appreciation for contributing as one of the developers of the official polling website for the 2026 Consumers’ Choice category.",
+      year: "2026",
+      icon: Medal,
+      highlight: true,
+      images: ["ormoc-appreciation.jpg"],
+      note: "Ormoc City · Certificate of Appreciation",
+    },
+    {
       title: "STI Bacolod Cluster CodeFest 2026",
       description: "2nd Runner Up",
       year: "2026",
@@ -324,7 +333,7 @@ export function Achievements() {
                             <ImageWithFallback
                               src={publicImage(mainImage)}
                               alt={`${achievement.title} main snapshot`}
-                              className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                              className={`h-full w-full transition-transform duration-700 group-hover:scale-105 ${achievement.title === "Tatak Ormoc Business Awards" ? "object-contain bg-muted" : "object-cover"}`}
                             />
                           </motion.div>
 

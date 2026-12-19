@@ -3,6 +3,7 @@ import { Hero } from "@/app/components/Hero";
 import { About } from "@/app/components/About";
 import { Projects } from "@/app/components/Projects";
 import { Achievements } from "@/app/components/Achievements";
+import { Certifications } from "@/app/components/Certifications";
 import { Skills } from "@/app/components/Skills";
 import { AllProjects } from "@/app/components/AllProjects";
 import { Contact } from "@/app/components/Contact";
@@ -17,6 +18,7 @@ export default function App() {
         "home",
         "about",
         "achievements",
+        "certifications",
         "projects",
         "skills",
         "all-projects",
@@ -66,6 +68,7 @@ export default function App() {
       <Hero />
       <About />
       <Achievements />
+      <Certifications />
       <Projects />
       <Skills />
       <AllProjects />

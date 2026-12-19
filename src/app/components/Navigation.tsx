@@ -12,6 +12,7 @@ export function Navigation({ activeSection }: NavigationProps) {
     { id: "home", label: "Home" },
     { id: "about", label: "About" },
     { id: "achievements", label: "Achievements" },
+    { id: "certifications", label: "Certifications" },
     { id: "projects", label: "Projects" },
     { id: "skills", label: "Skills" },
     { id: "all-projects", label: "All Projects" },
@@ -40,7 +41,7 @@ export function Navigation({ activeSection }: NavigationProps) {
           <div className="text-xl font-semibold">Gabzcah</div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden lg:flex gap-5 xl:gap-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
@@ -59,7 +60,7 @@ export function Navigation({ activeSection }: NavigationProps) {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2"
+            className="lg:hidden p-2"
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -68,7 +69,7 @@ export function Navigation({ activeSection }: NavigationProps) {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden py-4 space-y-4">
+          <div className="lg:hidden py-4 space-y-4">
             {navItems.map((item) => (
               <button
                 key={item.id}

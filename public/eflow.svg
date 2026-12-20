@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Arial, sans-serif" fill="#19292a">
+<title>eFlow concept illustration</title>
+<defs>
+  <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#6a91ff" stop-opacity=".55"/><stop offset="1" stop-color="#698fff" stop-opacity="0"/></linearGradient>
+  <path id="curve" d="M0 112 C22 89 40 108 60 66S103 112 138 68 171 64 192 45 229 85 252 51 273 27 285 30 311 10 321 6"/>
+</defs>
+<g transform="translate(55 72) rotate(-7 280 215)">
+ <rect x="-4" y="-4" width="578" height="462" rx="23" fill="#505769"/>
+ <rect width="570" height="458" rx="20" fill="#0e1019"/>
+ <path d="M137 0V456M0 63H570" stroke="#303441"/>
+ <path fill="#85aaff" d="M21 24H45L40 30H16ZM21 33H38L33 39H16Z"/>
+ <g fill="white" font-weight="bold"><text x="51" y="38" font-size="22">eFlow</text>
+ <text x="162" y="38" font-size="15">Workspace overview</text></g>
+ <circle cx="530" cy="32" r="14" fill="#7795fc"/><text x="521" y="36" font-size="12" font-weight="bold">GC</text>
+ <g font-size="12" fill="#b6bed0">
+ <rect x="12" y="86" width="112" height="32" rx="6" fill="#2c3451"/>
+ <rect x="23" y="97" width="10" height="10" rx="2" stroke="currentColor" color="#a1baff" fill="none"/><text x="42" y="106">Overview</text>
+<rect x="23" y="136" width="10" height="10" rx="2" stroke="currentColor" color="#a1baff" fill="none"/><text x="42" y="145">Projects</text>
+<rect x="23" y="175" width="10" height="10" rx="2" stroke="currentColor" color="#a1baff" fill="none"/><text x="42" y="184">Proposals</text>
+<rect x="23" y="214" width="10" height="10" rx="2" stroke="currentColor" color="#a1baff" fill="none"/><text x="42" y="223">Budget</text>
+<rect x="23" y="253" width="10" height="10" rx="2" stroke="currentColor" color="#a1baff" fill="none"/><text x="42" y="262">Reports</text>
+<rect x="23" y="292" width="10" height="10" rx="2" stroke="currentColor" color="#a1baff" fill="none"/><text x="42" y="301">Settings</text>
+ </g>
+ <g transform="translate(162 86)"><rect width="120" height="82" rx="10" fill="#1c1f2d"/><text x="14" y="26" font-size="12" fill="#c4c6d5">Active projects</text><text x="14" y="61" font-size="26" fill="white" font-weight="bold">24</text><circle cx="97" cy="52" r="8" fill="#82a9ff"/></g>
+<g transform="translate(294 86)"><rect width="120" height="82" rx="10" fill="#1c1f2d"/><text x="14" y="26" font-size="12" fill="#c4c6d5">In review</text><text x="14" y="61" font-size="26" fill="white" font-weight="bold">8</text><circle cx="97" cy="52" r="8" fill="#e7a771"/></g>
+<g transform="translate(426 86)"><rect width="120" height="82" rx="10" fill="#1c1f2d"/><text x="14" y="26" font-size="12" fill="#c4c6d5">Completed</text><text x="14" y="61" font-size="26" fill="white" font-weight="bold">36</text><circle cx="97" cy="52" r="8" fill="#86d3c4"/></g>
+ <rect x="162" y="184" rx="10" width="384" height="212" fill="#1c1f2d"/>
+ <text x="181" y="213" font-size="15" font-weight="bold" fill="white">Project activity</text>
+ <g transform="translate(192 234)">
+ <path stroke="#373b4d" stroke-dasharray="3 4" d="M0 10H324M0 45H324M0 80H324M0 115H324"/>
+ <use href="#curve" fill="url(#fill)"/><use href="#curve" stroke="#83acff" stroke-width="3" fill="none"/>
+ </g>
+</g>
+</svg>

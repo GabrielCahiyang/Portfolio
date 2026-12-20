@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Arial, sans-serif" fill="#19292a">
+<title>ElderEase concept illustration</title>
+<g transform="translate(56 70) rotate(-6 250 230)">
+ <rect width="568" height="454" rx="20" fill="#f8fbf9"/>
+ <path d="M23 29Q25 18 35 25Q44 18 47 29Q49 35 35 44Q21 35 23 29" fill="#158375"/>
+ <text x="55" y="40" font-size="20" font-weight="bold" fill="#104c43">ElderEase</text>
+ <g font-size="12"><text x="240" y="37" fill="#187468" font-weight="bold">Overview</text><text x="323" y="37">Care plans</text><text x="415" y="37">Calendar</text></g>
+ <circle cx="526" cy="33" r="16" fill="#b8e0ce"/><path d="M23 65H542" stroke="#e1eae6"/>
+ <text x="26" y="112" font-size="26" font-weight="bold" letter-spacing="-1">Care overview</text>
+ <rect x="26" y="137" width="302" height="187" rx="15" fill="#126659"/>
+ <text x="49" y="173" fill="#bde5d9" font-size="15">Today's schedule</text>
+ <text x="49" y="216" fill="white" font-size="28" font-weight="bold">3 visits</text>
+ <path d="M28 271H93L106 259 119 285 136 234 154 297 170 267 182 271H211L222 253 238 284 249 269H326" fill="none" stroke="#9ef0c2" stroke-width="3"/>
+ <rect x="345" y="137" width="196" height="187" rx="15" fill="#e0eee7"/>
+ <text x="365" y="172" font-size="16" font-weight="bold">Care team</text>
+ <g transform="translate(378 202)"><circle r="14" fill="#ffa782"/><circle cy="-3" r="4" fill="white"/><path d="M-7 8Q0 -5 7 8Z" fill="white"/><text x="24" y="5" font-size="14">Nurse</text></g>
+<g transform="translate(378 245)"><circle r="14" fill="#a8ccff"/><circle cy="-3" r="4" fill="white"/><path d="M-7 8Q0 -5 7 8Z" fill="white"/><text x="24" y="5" font-size="14">Caregiver</text></g>
+<g transform="translate(378 288)"><circle r="14" fill="#f8ca56"/><circle cy="-3" r="4" fill="white"/><path d="M-7 8Q0 -5 7 8Z" fill="white"/><text x="24" y="5" font-size="14">Family</text></g>
+ <text x="26" y="367" font-size="19" font-weight="bold">Upcoming visits</text>
+</g>
+</svg>
